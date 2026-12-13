@@ -2,7 +2,7 @@ import data from "@/data/portfolio.json";
 
 export type Skill = { name: string; icon: string; color: string; colorLight?: string };
 export type SkillGroup = { group: string; items: Skill[] };
-export type Project = { title: string; description: string; tech: string[]; github: string; live: string; preview: string; type: string; image?: string };
+export type Project = { title: string; description: string; tech: string[]; github: string; live?: string; preview: string; type: string; image?: string };
 
 export const portfolio = data;
 export const skills: SkillGroup[] = data.skills;
