@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: 245 245 247; --surface: 255 255 255; --fg: 24 25 29; --muted: 98 102 112; --line: 222 223 228; }
+.dark { --bg: 20 22 26; --surface: 28 31 37; --fg: 236 236 238; --muted: 148 152 163; --line: 46 49 57; }
+
+html { scroll-behavior: smooth; }
+body { @apply bg-bg font-sans text-fg antialiased; transition: background-color .25s, color .25s; }
+::selection { background: rgb(var(--fg) / .18); }
+:focus-visible { outline: 2px solid rgb(var(--fg)); outline-offset: 3px; border-radius: 4px; }
+
+.link-u { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .3s ease; }
+.link-u:hover, .link-u:focus-visible { background-size: 100% 1px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ---------- polish layer (monochrome) ---------- */
+.dots { background-image: radial-gradient(rgb(var(--fg) / .16) 1px, transparent 1px); background-size: 26px 26px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 35%, transparent 95%); mask-image: linear-gradient(to bottom, #000 35%, transparent 95%); }
+.dots-hi { background-image: radial-gradient(rgb(var(--fg) / .75) 1.2px, transparent 1.2px); background-size: 26px 26px; opacity: 0; transition: opacity .4s;
+  -webkit-mask-image: radial-gradient(200px circle at var(--mx, 50%) var(--my, 30%), #000, transparent 70%); mask-image: radial-gradient(200px circle at var(--mx, 50%) var(--my, 30%), #000, transparent 70%); }
+.hero:hover .dots-hi { opacity: 1; }
+.spot-glow { background: radial-gradient(200px circle at var(--x, 50%) var(--y, 50%), rgb(var(--fg) / .09), transparent 70%); }
+.spot:hover .spot-glow { opacity: 1; }
+.spot { transition: border-color .3s, transform .3s; }
+.spot:hover { border-color: rgb(var(--fg) / .35); }
+
+/* ---------- hero orbit + extras ---------- */
+@keyframes orbit { to { transform: rotate(360deg); } }
+@keyframes orbit-rev { to { transform: rotate(-360deg); } }
+@keyframes cue { 0% { transform: translateY(0); opacity: 0; } 30% { opacity: 1; } 70% { opacity: 1; } 100% { transform: translateY(14px); opacity: 0; } }
+.spin { animation: orbit var(--d, 60s) linear infinite; }
+.spin-rev { animation: orbit-rev var(--d, 60s) linear infinite; }
+.orbit:hover .spin, .orbit:hover .spin-rev { animation-play-state: paused; }
+.cue-dot { animation: cue 1.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .spin, .spin-rev, .cue-dot { animation: none; } }
+* { scrollbar-width: thin; scrollbar-color: rgb(var(--muted) / .4) transparent; }

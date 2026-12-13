@@ -1,0 +1,201 @@
+{
+  "site": {
+    "url": "https://your-domain.com",
+    "title": "Shehab Rady | Junior Software Engineer",
+    "description": "Portfolio of Shehab Rady, a junior full-stack software engineer in Cairo building web apps with React, Next.js, Nest.js and .NET.",
+    "keywords": [
+      "Junior Software Engineer",
+      "Full-Stack Developer",
+      "React Developer",
+      "Next.js",
+      "Nest.js",
+      ".NET Developer",
+      "Cairo",
+      "Egypt",
+      "Portfolio"
+    ]
+  },
+  "personal": {
+    "name": "Shehab Rady",
+    "role": "Junior Software Engineer",
+    "headline": "Junior software engineer",
+    "intro": "Hi, I turn ideas into production-ready applications with modern tools and clean architecture.",
+    "location": "Cairo, Egypt",
+    "email": "shehabrady72@gmail.com",
+    "github": "https://github.com/ShehabRady223",
+    "linkedin": "https://www.linkedin.com/in/shehab-rady-6008aa334?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "cv": "/cv.pdf",
+    "openToWork": true,
+    "photo": "",
+    "roles": [
+      "web interfaces",
+      "REST APIs",
+      "full-stack apps",
+      "automations",
+      "secure software"
+    ]
+  },
+  "about": [
+    "I'm a full-stack developer based in Cairo, Egypt, with a Computer Science background and a strong interest in building software that is reliable, clear, and easy to maintain.",
+    "I work across the whole stack: Next.js on the frontend, NestJS, Express.js, and ASP.NET on the backend, and MongoDB and SQL Server for data. I write unit tests with Jest, use Git and GitHub for version control, and use Docker to keep development environments consistent. I also have a foundation in workflow automation with n8n and in cybersecurity concepts, which helps me think about security from the start.",
+    "I enjoy breaking down problems, learning new tools quickly, and working closely with people to turn requirements into working products. I'm open to full-time roles and freelance projects, so if you have something in mind, I'd be glad to hear about it."
+  ],
+  "education": {
+    "title": "B.Sc. in Computer Science",
+    "place": "HIGHER INSTITUTE OF COMPUTER SCIENCE AND INFORMATION SYSTEMS, 6-OCTOBER CITY",
+    "period": "2022 – 2026"
+  },
+  "learning": [
+    "n8n automation",
+    "Penetration testing basics"
+  ],
+  "skills": [
+    {
+      "group": "Frontend",
+      "items": [
+        {
+          "name": "React.js",
+          "icon": "SiReact",
+          "color": "#61DAFB",
+          "colorLight": "#0E9CC5"
+        },
+        {
+          "name": "Next.js",
+          "icon": "SiNextdotjs",
+          "color": ""
+        },
+        {
+          "name": "TypeScript",
+          "icon": "SiTypescript",
+          "color": "#3178C6"
+        },
+        {
+          "name": "Tailwind CSS",
+          "icon": "SiTailwindcss",
+          "color": "#38BDF8",
+          "colorLight": "#0EA5E9"
+        }
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        {
+          "name": "Nest.js",
+          "icon": "SiNestjs",
+          "color": "#E0234E"
+        },
+        {
+          "name": "Express.js",
+          "icon": "SiExpress",
+          "color": ""
+        },
+        {
+          "name": ".NET",
+          "icon": "SiDotnet",
+          "color": "#7C5CFF",
+          "colorLight": "#512BD4"
+        },
+        {
+          "name": "Entity Framework",
+          "icon": "FiLayers",
+          "color": "#A78BFA",
+          "colorLight": "#7C3AED"
+        }
+      ]
+    },
+    {
+      "group": "Databases",
+      "items": [
+        {
+          "name": "MongoDB",
+          "icon": "SiMongodb",
+          "color": "#47A248"
+        },
+        {
+          "name": "SQL Server",
+          "icon": "FiDatabase",
+          "color": "#E5484D"
+        }
+      ]
+    },
+    {
+      "group": "Tools and testing",
+      "items": [
+        {
+          "name": "Jest",
+          "icon": "SiJest",
+          "color": "#F2495C"
+        },
+        {
+          "name": "Docker",
+          "icon": "SiDocker",
+          "color": "#2496ED"
+        },
+        {
+          "name": "Git / GitHub",
+          "icon": "SiGit",
+          "color": "#F05032"
+        }
+      ]
+    },
+    {
+      "group": "Fundamentals",
+      "items": [
+        {
+          "name": "Automation (n8n)",
+          "icon": "SiN8N",
+          "color": "#FF6D5A"
+        },
+        {
+          "name": "Penetration testing",
+          "icon": "FiShield",
+          "color": "#10B981",
+          "colorLight": "#059669"
+        }
+      ]
+    }
+  ],
+  "projects": [
+        {
+      "title": "Quick Show",
+      "description": "A modern, responsive cinema website for browsing movies, viewing showtimes, selecting seats, and booking tickets.",
+      "tech": [
+        "React.js",
+        "Tailwind"
+      ],
+      "github": "https://github.com/ShehabRady223/QuickShow",
+      "live": "https://quicshow.vercel.app/",
+      "preview": "kanban",
+      "image": "/ScreenshotQuickShow.png",
+      "type": "Frontend"
+    },
+    {
+      "title": "TaskFlow",
+      "description": "Team task manager with boards, role-based access and live updates.",
+      "tech": [
+        "Nest.js",
+        "MongoDB",
+        "Typescript"
+      ],
+      "github": "https://github.com/ShehabRady223/Task-Manger-System/tree/main/Backend",
+      "preview": "api",
+      "image": "",
+      "type": "Backend"
+    },
+    {
+      "title": "ShopLine API",
+      "description": "E-commerce REST API with JWT auth, orders and inventory, documented with Swagger.",
+      "tech": [
+        ".NET",
+        "Entity Framework",
+        "SQL Server"
+      ],
+      "github": "https://github.com/ShehabRady223/Ecommerce-ASP.NET",
+      "live": "",
+      "preview": "api",
+      "image": "",
+      "type": "Backend"
+    }
+  ]
+}

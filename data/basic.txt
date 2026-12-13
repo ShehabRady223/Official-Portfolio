@@ -1,0 +1,217 @@
+{
+  "site": {
+    "url": "https://your-domain.com",
+    "title": "Ahmed Mostafa | Junior Software Engineer",
+    "description": "Portfolio of Ahmed Mostafa, a junior full-stack software engineer in Cairo building web apps with React, Next.js, Nest.js and .NET.",
+    "keywords": [
+      "Junior Software Engineer",
+      "Full-Stack Developer",
+      "React Developer",
+      "Next.js",
+      "Nest.js",
+      ".NET Developer",
+      "Cairo",
+      "Egypt",
+      "Portfolio"
+    ]
+  },
+  "personal": {
+    "name": "Shehab Rady",
+    "role": "Junior Software Engineer",
+    "headline": "Junior software engineer in Cairo.",
+    "intro": "Fresh out of university, no company experience yet. Everything here is project work I designed, built and tested on my own.",
+    "location": "Cairo, Egypt",
+    "email": "shehabrady72@gmail.com",
+    "github": "https://github.com/ShehabRady223",
+    "linkedin": "https://www.linkedin.com/in/shehab-rady-6008aa334?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "cv": "/cv.pdf",
+    "openToWork": true,
+    "photo": "",
+    "roles": [
+      "web interfaces",
+      "REST APIs",
+      "full-stack apps",
+      "automations",
+      "secure software"
+    ]
+  },
+  "about": [
+    "I started programming by building things I wanted to use, and I kept going. My projects cover the whole path: database schema, API, tests, interface, and deployment with Docker.",
+    "I'm comfortable in both the JavaScript and .NET ecosystems. Lately I've been learning n8n for automation and the basics of penetration testing, so I understand how the things I build can be attacked."
+  ],
+  "education": {
+    "title": "B.Sc. in Computer Science",
+    "place": "HIGHER INSTITUTE OF COMPUTER SCIENCE AND INFORMATION SYSTEMS, 6-OCTOBER CITY",
+    "period": "2022 – 2026"
+  },
+  "learning": [
+    "n8n automation",
+    "Penetration testing basics"
+  ],
+  "skills": [
+    {
+      "group": "Frontend",
+      "items": [
+        {
+          "name": "React.js",
+          "icon": "SiReact",
+          "color": "#61DAFB",
+          "colorLight": "#0E9CC5"
+        },
+        {
+          "name": "Next.js",
+          "icon": "SiNextdotjs",
+          "color": ""
+        },
+        {
+          "name": "TypeScript",
+          "icon": "SiTypescript",
+          "color": "#3178C6"
+        },
+        {
+          "name": "Tailwind CSS",
+          "icon": "SiTailwindcss",
+          "color": "#38BDF8",
+          "colorLight": "#0EA5E9"
+        }
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        {
+          "name": "Nest.js",
+          "icon": "SiNestjs",
+          "color": "#E0234E"
+        },
+        {
+          "name": "Express.js",
+          "icon": "SiExpress",
+          "color": ""
+        },
+        {
+          "name": ".NET",
+          "icon": "SiDotnet",
+          "color": "#7C5CFF",
+          "colorLight": "#512BD4"
+        },
+        {
+          "name": "Entity Framework",
+          "icon": "FiLayers",
+          "color": "#A78BFA",
+          "colorLight": "#7C3AED"
+        }
+      ]
+    },
+    {
+      "group": "Databases",
+      "items": [
+        {
+          "name": "MongoDB",
+          "icon": "SiMongodb",
+          "color": "#47A248"
+        },
+        {
+          "name": "SQL Server",
+          "icon": "FiDatabase",
+          "color": "#E5484D"
+        }
+      ]
+    },
+    {
+      "group": "Tools and testing",
+      "items": [
+        {
+          "name": "Jest",
+          "icon": "SiJest",
+          "color": "#F2495C"
+        },
+        {
+          "name": "Docker",
+          "icon": "SiDocker",
+          "color": "#2496ED"
+        },
+        {
+          "name": "Git / GitHub",
+          "icon": "SiGit",
+          "color": "#F05032"
+        }
+      ]
+    },
+    {
+      "group": "Fundamentals",
+      "items": [
+        {
+          "name": "Automation (n8n)",
+          "icon": "SiN8N",
+          "color": "#FF6D5A"
+        },
+        {
+          "name": "Penetration testing",
+          "icon": "FiShield",
+          "color": "#10B981",
+          "colorLight": "#059669"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "TaskFlow",
+      "description": "Team task manager with boards, drag and drop, role-based access and live updates.",
+      "tech": [
+        "Next.js",
+        "Nest.js",
+        "MongoDB",
+        "Docker"
+      ],
+      "github": "https://github.com/your-username/taskflow",
+      "live": "https://example.com",
+      "preview": "kanban",
+      "image": "",
+      "type": "Full-stack"
+    },
+    {
+      "title": "ShopLine API",
+      "description": "E-commerce REST API with JWT auth, orders and inventory, documented with Swagger.",
+      "tech": [
+        ".NET",
+        "Entity Framework",
+        "SQL Server"
+      ],
+      "github": "https://github.com/your-username/shopline",
+      "live": "",
+      "preview": "api",
+      "image": "",
+      "type": "Backend"
+    },
+    {
+      "title": "DevPulse Dashboard",
+      "description": "Dashboard for GitHub activity with charts and filters, backed by a tested Express API.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Express.js",
+        "Jest"
+      ],
+      "github": "https://github.com/your-username/devpulse",
+      "live": "https://example.com",
+      "preview": "chart",
+      "image": "",
+      "type": "Full-stack"
+    },
+    {
+      "title": "AutoDigest",
+      "description": "An n8n workflow that collects tech news, summarizes it and emails a daily digest.",
+      "tech": [
+        "n8n",
+        "REST APIs"
+      ],
+      "github": "https://github.com/your-username/autodigest",
+      "live": "",
+      "preview": "flow",
+      "image": "",
+      "type": "Automation"
+    }
+  ]
+}
