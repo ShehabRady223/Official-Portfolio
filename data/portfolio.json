@@ -1,6 +1,6 @@
 {
   "site": {
-    "url": "https://your-domain.com",
+    "url": "https://shehabrady-official-portfolio.vercel.app/",
     "title": "Shehab Rady | Junior Software Engineer",
     "description": "Portfolio of Shehab Rady, a junior full-stack software engineer in Cairo building web apps with React, Next.js, Nest.js and .NET.",
     "keywords": [
@@ -24,7 +24,7 @@
     "email": "shehabrady72@gmail.com",
     "github": "https://github.com/ShehabRady223",
     "linkedin": "https://www.linkedin.com/in/shehab-rady-6008aa334?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-    "cv": "/cv.pdf",
+    "cv": "/ShehabRadyFullstack.pdf",
     "openToWork": true,
     "photo": "",
     "roles": [
